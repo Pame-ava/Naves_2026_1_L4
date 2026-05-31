@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Naves_2026_1_L4.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{7C2170A5-548B-4E3F-AE19-96E66C059571}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Naves_2026_1_L4.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Naves_2026_1_L4Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{B541AAC4-49D8-438D-BB03-E44A2625678A}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Naves_2026_1_L4">
+      <UniqueIdentifier>{7354DC17-3407-4587-969F-28FCAC0A57F6}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\AcuaticoMina.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\AcuaticoMina.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\AcuaticoSubmarino.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\AcuaticoSubmarino.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\AereoAvion.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\AereoAvion.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\AereoDron.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\AereoDron.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Enemigo.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Enemigo.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\EnemigoAcuatico.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\EnemigoAcuatico.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\EnemigoAereo.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\EnemigoAereo.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\EnemigoExtraterrestre.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\EnemigoExtraterrestre.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\EnemigoTerrestre.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\EnemigoTerrestre.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\ExtraterrestreGuerrero.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\ExtraterrestreGuerrero.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\ExtraterrestreSabio.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\ExtraterrestreSabio.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Muro.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Muro.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\MuroFlotante.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\MuroFlotante.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\MuroMovil.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\MuroMovil.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\MuroTrampa.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\MuroTrampa.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4.Build.cs">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4GameMode.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4GameMode.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4Pawn.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4Pawn.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4Projectile.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Naves_2026_1_L4Projectile.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Proyectil.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Proyectil.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\TerrestreCamion.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\TerrestreCamion.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\TerrestreTanque.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\TerrestreTanque.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

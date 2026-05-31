@@ -1,0 +1,41 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-Naves_2026_1_L4-3028.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\Naves_2026_1_L4Editor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Enemigo.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoAcuatico.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoAereo.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoExtraterrestre.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoTerrestre.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\ExtraterrestreGuerrero.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\ExtraterrestreSabio.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Muro.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\MuroFlotante.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\MuroMovil.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\MuroTrampa.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4GameMode.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4Pawn.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4Projectile.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Enemigo.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoAcuatico.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoAereo.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoExtraterrestre.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\EnemigoTerrestre.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\ExtraterrestreGuerrero.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\ExtraterrestreSabio.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Muro.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\MuroFlotante.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\MuroMovil.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\MuroTrampa.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4.init.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4GameMode.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4Pawn.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Naves_2026_1_L4Projectile.gen.cpp.obj"
+"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Default.rc2.res"
+/OUT:"C:\Users\hp VICTUS\Documents\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\UE4Editor-Naves_2026_1_L4-3028.lib"

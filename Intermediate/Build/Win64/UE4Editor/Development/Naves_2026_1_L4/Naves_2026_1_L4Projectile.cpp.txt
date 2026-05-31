@@ -1,0 +1,7 @@
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Definitions.Naves_2026_1_L4.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Source\Naves_2026_1_L4\Naves_2026_1_L4Projectile.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Inc\Naves_2026_1_L4\Naves_2026_1_L4Projectile.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/ProjectileMovementComponent.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/MovementComponent.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\MovementComponent.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ProjectileMovementComponent.generated.h

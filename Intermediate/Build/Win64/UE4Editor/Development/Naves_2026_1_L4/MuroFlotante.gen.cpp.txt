@@ -1,0 +1,7 @@
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Development\Naves_2026_1_L4\Definitions.Naves_2026_1_L4.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Source\Naves_2026_1_L4/MuroFlotante.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Source\Naves_2026_1_L4\Muro.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Inc\Naves_2026_1_L4\Muro.generated.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Inc\Naves_2026_1_L4\MuroFlotante.generated.h
