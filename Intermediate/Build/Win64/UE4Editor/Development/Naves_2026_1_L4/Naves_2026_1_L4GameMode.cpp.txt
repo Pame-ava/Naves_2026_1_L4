@@ -38,3 +38,5 @@ F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Source\Naves_2026_1_L4\MuroMovil.h
 F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Inc\Naves_2026_1_L4\MuroMovil.generated.h
 F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Source\Naves_2026_1_L4\MuroTrampa.h
 F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Inc\Naves_2026_1_L4\MuroTrampa.generated.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Source\Naves_2026_1_L4\Cuadrilla.h
+F:\K Pamela\D\Unreal Projects\Naves_2026_1_L4\Intermediate\Build\Win64\UE4Editor\Inc\Naves_2026_1_L4\Cuadrilla.generated.h

@@ -2,12 +2,12 @@
 	"Targets": [
 		{
 			"Name": "Naves_2026_1_L4",
-			"Path": "C:\\Users\\hp VICTUS\\Documents\\Unreal Projects\\Naves_2026_1_L4\\Source\\Naves_2026_1_L4.Target.cs",
+			"Path": "F:\\K Pamela\\D\\Unreal Projects\\Naves_2026_1_L4\\Source\\Naves_2026_1_L4.Target.cs",
 			"Type": "Game"
 		},
 		{
 			"Name": "Naves_2026_1_L4Editor",
-			"Path": "C:\\Users\\hp VICTUS\\Documents\\Unreal Projects\\Naves_2026_1_L4\\Source\\Naves_2026_1_L4Editor.Target.cs",
+			"Path": "F:\\K Pamela\\D\\Unreal Projects\\Naves_2026_1_L4\\Source\\Naves_2026_1_L4Editor.Target.cs",
 			"Type": "Editor"
 		}
 	]

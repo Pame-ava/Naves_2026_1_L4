@@ -13,6 +13,7 @@
 #include "MuroFlotante.h"   
 #include "MuroMovil.h"
 #include "MuroTrampa.h"
+#include "Cuadrilla.h"
 
 ANaves_2026_1_L4GameMode::ANaves_2026_1_L4GameMode()
 {
@@ -25,6 +26,9 @@ ANaves_2026_1_L4GameMode::ANaves_2026_1_L4GameMode()
 
     EnemigoExtraterrestre = nullptr;
 }
+FTimerHandle TimerHandleCuadrilla;
+ACuadrilla* Cuadrilla1;
+ACuadrilla* Cuadrilla2;
 
 void ANaves_2026_1_L4GameMode::BeginPlay()
 {
@@ -171,10 +175,9 @@ void ANaves_2026_1_L4GameMode::FormarNavesFrentePawn()
 
     UE_LOG(LogTemp, Warning, TEXT("¡Naves formadas en V frente al jugador!"));
 
-    // Programar dispersión en 10 segundos
-    GetWorldTimerManager().SetTimer(TimerDispersar, this, &ANaves_2026_1_L4GameMode::DispersarNaves, 10.0f, false);
+    // Programar dispersión en 5 segundos
+    GetWorldTimerManager().SetTimer(TimerDispersar, this, &ANaves_2026_1_L4GameMode::DispersarNaves, 5.0f, false);
 }
-
 void ANaves_2026_1_L4GameMode::DispersarNaves()
 {
     UWorld* World = GetWorld();

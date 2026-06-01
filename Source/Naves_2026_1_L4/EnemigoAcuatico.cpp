@@ -10,9 +10,13 @@ AEnemigoAcuatico::AEnemigoAcuatico()
 
 void AEnemigoAcuatico::Mover(float DeltaTime)
 {
-    // Usar la lógica base
-    Super::Mover(DeltaTime);
+    FVector PosicionActual = GetActorLocation();
 
-    // Aquí podrías añadir algún comportamiento extra,
-    // por ejemplo zig-zag o aceleración temporal.
+    // Oscilación en Y
+    float Oscilacion = FMath::Sin(GetWorld()->TimeSeconds * 3.0f) * 200.0f;
+
+    FVector Direccion = FVector(1, Oscilacion, 0).GetSafeNormal();
+    FVector NuevaUbicacion = PosicionActual + Direccion * VelocidadMovimiento * DeltaTime;
+
+    SetActorLocation(NuevaUbicacion);
 }

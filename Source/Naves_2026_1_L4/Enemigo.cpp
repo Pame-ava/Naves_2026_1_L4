@@ -49,7 +49,7 @@ void AEnemigo::CargarRuta()
 	// Agregar punto inicial
 	PuntosRuta.Add(PosicionInicial);
 
-	// Generar 10 waypoints aleatorios (líneas rectas H/V/D)
+	// Generar 10 enemigos aleatorios (líneas rectas H/V/D)
 	for (int32 i = 0; i < 10; i++)
 	{
 		float X = FMath::RandRange(WorldLimitesMin.X, WorldLimitesMax.X);

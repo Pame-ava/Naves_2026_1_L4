@@ -3,7 +3,7 @@
   <ItemGroup>
     <None Include="..\..\Naves_2026_1_L4.uproject" />
     <Filter Include="Source">
-      <UniqueIdentifier>{7C2170A5-548B-4E3F-AE19-96E66C059571}</UniqueIdentifier>
+      <UniqueIdentifier>{74E6CA55-567F-4F8E-9D97-BFD5411CA7ED}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\Naves_2026_1_L4.Target.cs">
       <Filter>Source</Filter>
@@ -11,8 +11,10 @@
     <None Include="..\..\Source\Naves_2026_1_L4Editor.Target.cs">
       <Filter>Source</Filter>
     </None>
+    <None Include="..\..\.gitattributes" />
+    <None Include="..\..\.gitignore" />
     <Filter Include="Config">
-      <UniqueIdentifier>{B541AAC4-49D8-438D-BB03-E44A2625678A}</UniqueIdentifier>
+      <UniqueIdentifier>{74E6413B-B09E-4779-ABDB-10ECBA7673C2}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Config\DefaultEditor.ini">
       <Filter>Config</Filter>
@@ -30,7 +32,7 @@
       <Filter>Config</Filter>
     </None>
     <Filter Include="Source\Naves_2026_1_L4">
-      <UniqueIdentifier>{7354DC17-3407-4587-969F-28FCAC0A57F6}</UniqueIdentifier>
+      <UniqueIdentifier>{D1D018CC-C559-48C4-AF66-5418371FF3CE}</UniqueIdentifier>
     </Filter>
     <ClCompile Include="..\..\Source\Naves_2026_1_L4\AcuaticoMina.cpp">
       <Filter>Source\Naves_2026_1_L4</Filter>
@@ -54,6 +56,18 @@
       <Filter>Source\Naves_2026_1_L4</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\Naves_2026_1_L4\AereoDron.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\AereoHelicoptero.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\AereoHelicoptero.h">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Naves_2026_1_L4\Cuadrilla.cpp">
+      <Filter>Source\Naves_2026_1_L4</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Naves_2026_1_L4\Cuadrilla.h">
       <Filter>Source\Naves_2026_1_L4</Filter>
     </ClInclude>
     <ClCompile Include="..\..\Source\Naves_2026_1_L4\Enemigo.cpp">
